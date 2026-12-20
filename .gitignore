@@ -1,5 +1,7 @@
 venv/
 __pycache__/
-*.рус
+*.pyc
 samples/
+sample_data/cleaned_*
+eval_results.txt
 .DS_Store
